@@ -1362,7 +1362,7 @@
                     <h3 class="v18-h"><i class="icon-truck"></i> Delivery Details</h3>
                     <div style="margin-bottom:12px;">
                         <label class="v18-label" for="v18Name">Full Name <span style="color:#ef4444;">*</span></label>
-                        <input id="v18Name" class="v18-input" type="text" autocomplete="name" placeholder="e.g. Ada Obi" value="${escapeHtml(user.full_name || '')}">
+                        <input id="v18Name" class="v18-input" type="text" autocomplete="name" placeholder="e.g. David Wilkins" value="${escapeHtml(user.full_name || '')}">
                     </div>
                     <div style="margin-bottom:12px;">
                         <label class="v18-label" for="v18Location">Delivery Location <span style="color:#ef4444;">*</span></label>
@@ -1374,7 +1374,7 @@
                         <button type="button" class="v18-pill" data-channel="telegram">Telegram</button>
                     </div>
                     <label class="v18-label" for="v18Phone" id="v18PhoneLabel">WhatsApp Number <span style="color:#ef4444;">*</span></label>
-                    <input id="v18Phone" class="v18-input" type="tel" inputmode="tel" autocomplete="tel" placeholder="+234 801 234 5678" value="${escapeHtml(user.phone || '')}">
+                    <input id="v18Phone" class="v18-input" type="tel" inputmode="tel" autocomplete="tel" placeholder="+13322617138" value="${escapeHtml(user.phone || '')}">
                     <p style="color:#94a3b8;font-size:0.75rem;margin:7px 0 0;">Enter the number linked to your selected WhatsApp or Telegram account. We’ll use it to confirm and deliver your order.</p>
                     <div style="margin-top:12px;">
                         <label class="v18-label" for="v18Email">Email Address <span style="color:#ef4444;">*</span></label>
@@ -1558,7 +1558,7 @@
                 b.classList.toggle('on', b.getAttribute('data-channel') === channel);
             });
             phoneLabel.innerHTML = (channel === 'telegram' ? 'Your Telegram Number' : 'Your WhatsApp Number') + ' <span style="color:#ef4444;">*</span>';
-            phoneInput.placeholder = channel === 'telegram' ? '+234 801 234 5678 (Telegram)' : '+234 801 234 5678';
+            phoneInput.placeholder = channel === 'telegram' ? '+13322617138 (Telegram)' : '+13322617138';
             validateForm();
         }
 
