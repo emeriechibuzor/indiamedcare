@@ -46,8 +46,8 @@ const REPLACEMENTS = [
    '"The wellness bundle I ordered exceeded my expectations. Genuine products and it arrived faster than I expected. Highly recommend!"'],
   ['"Finally found a store that understands quality. The household collection is beautiful and adds such elegance to my home. Love it!"',
    '"Finally found a store that understands quality. The healthcare range is affordable and everything arrived in perfect condition. Love it!"'],
-  ['"Best online shopping experience I\'ve had in Nigeria. The kids\' collection is adorable and well-made. My daughter loves her new shoes!"',
-   '"Best online health shop I\'ve used in Nigeria. The products are genuine and well packaged, and my whole family now orders from here!"'],
+  ['"Best online shopping experience I\'ve had in India. The kids\' collection is adorable and well-made. My daughter loves her new shoes!"',
+   '"Best online health shop I\'ve used in India. The products are genuine and well packaged, and my whole family now orders from here!"'],
   ['"I bought accessories for a wedding and received so many compliments. The quality speaks for itself. JMPOTTERS is now my go-to store."',
    '"I bought multivitamins and baby care products and received them the next day. The quality speaks for itself. ZETRA is now my go-to store."'],
   // Logo / placeholder assets
